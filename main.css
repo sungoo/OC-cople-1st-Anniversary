@@ -1,6 +1,6 @@
 body{
     margin: 0%;
-    background-color: dimgray;
+    background-color: rgb(27, 26, 26);
 }
 
 #container{
@@ -44,6 +44,122 @@ body{
     background-position: left -80px;
     background-size: 100%;
     background-attachment: fixed;
+}
+
+.devide-block{
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background: url(images/LoveRabbits.png);
+    background-repeat: no-repeat;
+    background-size: 10%;
+    background-position: center;
+
+    text-align: center;
+    color: palevioletred;
+    text-decoration: double;
+}
+
+.p-image{
+    display: block;
+    position: absolute;
+    top: -140px;
+    left: 40%;
+}
+
+#peong{
+    background-image: url(images/평화.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 400px;
+    height: 400px;
+    transform: rotate(20deg);
+    z-index: 1
+}
+
+#peong-after{
+    background-image: url(images/평화두상.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 250px;
+    height: 250px;
+    transform: rotate(20deg);
+    z-index: 1
+}
+
+#ock{
+    background-image: url(images/고라니.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 300px;
+    height: 300px;
+    transform: rotate(10deg);
+}
+
+#ock-after{
+    background-image: url(images/블스.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    width: 300px;
+    height: 300px;
+    transform: rotate(10deg);
+}
+
+#introblock{
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(2, auto);
+
+    padding: 10px;
+}
+
+.introduce{
+    position: relative;
+    padding: 30px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgb(110, 116, 121);
+    border-radius: 30px;
+    background-color: rgb(61, 58, 58);
+    color: aliceblue;
+
+    transition: all 0.5s;
+}
+
+.introduce .before-change{
+    transition: all;
+    transition-delay: 0.1s;
+}
+.introduce .after-change{
+    transition: all;
+    transition-delay: 0.15s;
+}
+
+.introduce:hover{
+    box-shadow: 0 0 15px rgb(78, 78, 78);
+}
+.introduce:active{
+    transform: rotateY(180deg);
+}
+.introduce:active .before-change{
+    opacity: 0%;
+}
+.introduce:active .after-change{
+    opacity: 100%;
+}
+
+.introduce.peongwha{
+    position: relative;
+    top: 200px;
+}
+
+.before-change{
+    position: absolute;
+}
+
+.after-change{
+    transform: rotateY(180deg);
+    opacity: 0%;
 }
 
 #footer{
